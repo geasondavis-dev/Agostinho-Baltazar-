@@ -52,3 +52,4 @@ AREAS OF INTEREST
 - Artificial Intelligence
 - Cybersecurity 
 - Computer Engineering 
+- Software Engineering
