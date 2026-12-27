@@ -1,94 +1,52 @@
-AGOSTINHO BALTAZAR
+# Facial Recognition Technology for Residential Security
 
-IT Technician | Python Developer | Technology Enthusiast
+**Academic Technology Project | Computer Vision | Python | Embedded Systems**
 
-Welcome to my professional technology portfolio!
+## 1. Project Overview
 
-ABOUT ME
+The Facial Recognition Technology for Residential Security is an academic technology project developed to explore the application of facial recognition and electronic automation in residential access control.
 
-I am an Information Technology graduate with practical experience in computer hardware and software maintenance, technical support, computer networking and digital technologies.
+The system captures facial images through a webcam, analyzes facial characteristics and compares them with previously registered individuals. Based on the recognition result, it determines whether access should be authorized or denied.
 
-I have a strong interest in software development, telecommunications, computer systems and technological innovation. I enjoy developing technical solutions and expanding my knowledge through practical projects.
+For authorized individuals, an Arduino-controlled servo motor simulates the opening of an access door. LEDs provide visual feedback about the system's operating status.
 
-TECHNICAL SKILLS
+## 2. Project Background
 
-- Computer Hardware and Software Maintenance
-- Computer Troubleshooting and Technical Support
-- Python Programming
-- Computer Networks (LAN and Wi-Fi)
-- Router and Switch Configuration
-- Microsoft Office
-- Operating Systems Installation and Configuration
+This project was developed and presented by Agostinho Baltazar as part of his final secondary school project (Professional Aptitude Project – PAP), demonstrating practical knowledge of programming, computer vision, facial recognition and embedded systems.
 
-PROFESSIONAL EXPERIENCE
+## 3. Main Objectives
 
-Hardware and Software Technician
+- Explore facial recognition technology for residential security.
+- Develop an automated access control prototype.
+- Identify registered and unregistered individuals.
+- Integrate computer vision with electronic hardware.
+- Apply programming concepts to a practical technological challenge.
 
-Francistech FT – Benguela, Angola
-
-Graphic Arts Operator
-
-Venâncio Lambo Lda – Huambo, Angola
-
-EDUCATION
-
-Secondary Education in Informatics
-
-Instituto Politécnico do Cachiungo – Angola
-
-FEATURED PROJECT
-
-Facial Recognition System for Residential Security
-
-Technology: Python
-
-A personal technology project focused on developing a facial recognition system for residential security applications.
-
-Project documentation and demonstration will be presented in this portfolio.
-
-AREAS OF INTEREST
-
-- Telecommunications Engineering
-- Artificial Intelligence
-- Cybersecurity 
-- Computer Engineering 
-
-     Project Background
-
-This project was developed by Agostinho Baltazar as part of his final secondary school project (Professional Aptitude Project – PAP). It was developed and presented as part of the completion requirements of his secondary technical education, demonstrating practical knowledge of programming, computer vision, facial recognition and embedded systems.
-Facial Recognition Technology for Residential Security
-
-Project Overview
-
-The Facial Recognition Technology for Residential Security is a technology project developed to improve residential access control through facial recognition and electronic automation.
-
-The system uses a camera to capture facial images and compare them with previously registered individuals. Based on the recognition result, the system determines whether access should be granted or denied.
-
-When an authorized person is recognized, an Arduino-controlled servo motor simulates the opening of an access door. LEDs provide visual feedback about the system's status.
-
-Main Features
+## 4. Main Features
 
 - Facial detection and recognition.
 - Identification of registered individuals.
 - Authorized and unauthorized access decisions.
-- Automatic servo motor control.
+- Servo motor control through Arduino.
 - LED-based visual status indicators.
 - Communication between Python and Arduino.
 
-Technologies and Tools
+## 5. Technologies and Tools
 
-- Python
-- C++
-- OpenCV
-- Dlib
-- Face Recognition
-- NumPy
-- CVZone
-- PyFirmata
-- CMake
-- PyCharm
+| Technology | Application |
+|---|---|
+| Python | Main programming language |
+| C++ | Arduino programming |
+| OpenCV | Image processing and computer vision |
+| Dlib | Facial analysis |
+| Face Recognition | Facial recognition |
+| NumPy | Numerical operations |
+| CVZone | Computer vision utilities |
+| PyFirmata | Python-Arduino communication |
+| CMake | Build configuration |
+| PyCharm | Development environment |
 
-Hardware Components
+## 6. Hardware Components
 
 - Logitech C720 Webcam
 - Arduino Uno R3
@@ -96,14 +54,47 @@ Hardware Components
 - Computer
 - LEDs
 
-How It Works
+## 7. System Operation
 
-1. The webcam captures images of individuals.
-2. The system detects and analyzes faces.
-3. Facial features are compared with the registered database.
-4. Access is granted or denied based on the comparison.
+1. The webcam captures an individual's face.
+2. The software detects and analyzes the face.
+3. Facial information is compared with registered individuals.
+4. The system determines whether access is authorized or denied.
 5. The Arduino controls the servo motor and LEDs according to the result.
 
-Author
+## 8. Testing and Results
 
-Agostinho Baltazar
+The prototype was tested using images of registered and unregistered individuals.
+
+The tests demonstrated the system's ability to analyze facial images, recognize registered individuals and identify images that were not associated with registered users.
+
+Screenshots documenting the recognition process and access decisions are available in the [`screenshots`](screenshots/) folder.
+
+## 9. Project Structure
+
+- `main.py` – Main project program.
+- `Project02.py` – Facial recognition implementation.
+- `Servo.py` – Servo motor control.
+- `Teste.py` – Testing program.
+- `requirements.txt` – Python dependencies.
+- `hardware/` – Electronic wiring documentation.
+- `screenshots/` – Project testing screenshots.
+
+## 10. Learning Outcomes
+
+This project provided practical experience in:
+
+- Python programming.
+- Computer vision and image processing.
+- Facial recognition technologies.
+- Microcontroller programming.
+- Software and hardware integration.
+- Development and testing of technological prototypes.
+
+## 11. Project Status
+
+Academic prototype developed and presented as part of secondary technical education. Source code and available technical documentation are included in this repository.
+
+## Author
+
+**Agostinho Baltazar**
