@@ -97,4 +97,4 @@ Academic prototype developed and presented as part of secondary technical educat
 
 ## Author
 
-**Agostinho Baltazar**
+**Agostinho De Sousa Baltazar**
